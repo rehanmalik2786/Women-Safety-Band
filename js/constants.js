@@ -23,9 +23,9 @@ const INITIAL_HISTORY = [
    ============================================ */
 
 const SPEECH = {
-  en: "Let the girl go. Your location, audio, and video have been sent to her parents, who can see you live, and also to the police. It would be better for you to let her go, or the police will arrest you.",
+  en: "Let the girl go. Your location, audio, and video have been sent to her parents and also to the police, who can see you live. It would be better for you to let her go, or the police will arrest you.",
 
-  hi: "लड़की को छोड़ दो। तुम्हारी लोकेशन, ऑडियो और वीडियो उसके माता-पिता को भेज दिए गए हैं, जो तुम्हें लाइव देख सकते हैं, और पुलिस को भी। बेहतर होगा कि तुम उसे जाने दो, वरना पुलिस तुम्हें गिरफ्तार कर लेगी।",
+  hi: "लड़की को छोड़ दो। तुम्हारी लोकेशन, ऑडियो और वीडियो उसके माता-पिता और पुलिस को भेज दिए गए हैं, जो तुम्हें लाइव देख सकते हैं। बेहतर होगा कि तुम उसे जाने दो, वरना पुलिस तुम्हें गिरफ्तार कर लेगी।",
 };
 
 // MP3 Audio Engine
